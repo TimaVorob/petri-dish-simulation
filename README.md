@@ -51,8 +51,8 @@ UML Class Diagram:
 Simulation Output and Testing
 
 SCREENSHOTS
-![Simulation Output](docs/Main.png)
-![Test Results](docs/PetriTests.png)
+![Simulation Output](docs/screenshots/Main.png)
+![Test Results](docs/screenshots/PetriTests.png)
 
 Testing summary:
 
